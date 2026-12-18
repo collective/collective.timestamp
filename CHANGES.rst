@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-1.6 (unreleased)
+1.6 (2026-12-18)
 ----------------
 
 - Use a native namespace package (PEP 420) for ``collective``. Remove the
