@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Installer for the collective.timestamp package."""
 
-from setuptools import find_packages
+from setuptools import find_namespace_packages
 from setuptools import setup
 
 
@@ -42,8 +42,7 @@ setup(
         "Tracker": "https://github.com/collective/collective.timestamp/issues",
     },
     license="GPL version 2",
-    packages=find_packages("src", exclude=["ez_setup"]),
-    namespace_packages=["collective"],
+    packages=find_namespace_packages("src", exclude=["ez_setup"]),
     package_dir={"": "src"},
     include_package_data=True,
     zip_safe=False,

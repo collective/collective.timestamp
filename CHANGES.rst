@@ -5,7 +5,9 @@ Changelog
 1.6 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Use a native namespace package (PEP 420) for ``collective``. Remove the
+  ``pkg_resources`` namespace declaration.
+  [aduchene]
 
 
 1.5 (2025-09-10)
